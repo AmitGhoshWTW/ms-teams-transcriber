@@ -1,0 +1,35 @@
+version: "3.9"
+
+services:
+
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama
+    restart: always
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    networks:
+      - transcriber_net
+
+  api:
+    build: ./api
+    container_name: teams_transcriber_api
+    restart: always
+    ports:
+      - "8000:8000"
+    depends_on:
+      - ollama
+    volumes:
+      - ./recordings:/app/recordings
+      - ./transcripts:/app/transcripts
+    networks:
+      - transcriber_net
+
+volumes:
+  ollama_data:
+
+networks:
+  transcriber_net:
+    driver: bridge

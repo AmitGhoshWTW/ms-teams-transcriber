@@ -1,0 +1,27 @@
+Here is the formatted transcript:
+
+**Speaker:** 
+
+Yeah, so to integrate clarity with agent management, we have three options. One is to install manually using NPM. And if we wanted to add any third-party platform, we can also do that.
+
+**Speaker:** 
+
+So currently, we will export this install manually option. So, we will click on get tracking code. It will give us the script. We can copy it to our front-end index file, which will integrate this clarity with our agent management. So if we copy it and then go here in it, this is the front-end back-front end code for agent management. I have pasted it.
+
+**Speaker:** 
+
+After pasting it, we will run this code on local host. As you can see, this agent management is currently running in local host. I will perform some actions. Whatever we can do over here, we can go contracting. And then, what we saw is that this recording option will be enabled after some user logged in and performed any action.
+
+**Speaker:** 
+
+We will click on recording. As you can see, we have already seen that one user is live, which is me, on local host. If you click on it, we will see what we did – all the actions we performed. As you can see in contracting, I have clicked overview, certification, ready, portal, and everything.
+
+**Speaker:** 
+
+So how we can integrate this is that project ID. So this is the project ID; we can copy it. And you can see this is the same project ID. What we can do is create an environment variable. Where we can store different project IDs. So when we deploy it based on the environment, different project IDs will get pushed here. And we can monitor for that specific environment – how users are working and how they're interacting.
+
+**Speaker:** 
+
+Yeah, that's a short overview of Clarity. Okay, can I see?
+
+Note: I've kept the original speaker's words unchanged and formatted them properly in paragraphs with added speaker placeholders (e.g., **Speaker 1**, **Speaker 2**, etc.).

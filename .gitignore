@@ -1,0 +1,102 @@
+# =====================================
+# PYTHON / FASTAPI / WIN11 .gitignore
+# =====================================
+
+# --- Virtual Environment ---
+venv/
+env/
+ENV/
+
+# --- Python Cache ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+
+# --- Build / Distribution ---
+build/
+dist/
+*.egg-info/
+.eggs/
+*.whl
+
+# --- VSCode / IDEs ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw*
+*.user
+
+# --- Logs ---
+logs/
+*.log
+
+# --- Temporary Files ---
+*.tmp
+*.temp
+*.bak
+*.swp
+*.DS_Store
+
+# --- Recordings & Outputs ---
+# Keep folders but ignore contents
+recordings/*
+!recordings/.gitkeep
+
+transcripts/*
+!transcripts/.gitkeep
+
+# --- Model Cache Files ---
+*.bin
+*.onnx
+*.safetensors
+*.h5
+
+# --- Uvicorn / FastAPI ---
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+
+# --- Environment Variable Files ---
+.env
+*.env
+
+# --- Windows Files ---
+Thumbs.db
+desktop.ini
+
+# --- Python Installer Cache ---
+pip-wheel-metadata/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- PyInstaller ---
+*.manifest
+*.spec
+
+# --- pytest / coverage ---
+.cache/
+.coverage
+htmlcov/
+
+# --- MyPy ---
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# --- PyCharm ---
+*.iml
+*.ipr
+*.iws
+
+# --- Mac ---
+.DS_Store
+.AppleDouble
+.LSOverride

@@ -1,0 +1,14 @@
+Here is the summary:
+
+**Executive Summary (5-8 lines)**
+
+The meeting discussed the approach to implementing a change tracking system using SQL Server and Azure Functions/Background Processes. The team decided to use a .NET background process to fetch changes from the employee table, store them in an outbox storage, and then publish events to an Azure Event Hub. Two background processes will be used: one for reading changes and another for publishing events. The team also discussed using the STAR project tool to create application templates and the importance of testing locally.
+
+**Key Discussion Points (bullet points)**
+
+• Use a .NET background process instead of an Azure Function to fetch changes from the employee table
+• Store changes in an outbox storage table
+• Publish events to an Azure Event Hub
+• Use two background processes: one for reading changes and another for publishing events
+• Utilize the STAR project tool to create application templates
+• Test locally using a Docker setup and emulator for the event hub

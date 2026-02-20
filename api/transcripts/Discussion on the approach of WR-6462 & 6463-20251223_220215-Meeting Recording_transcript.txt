@@ -1,0 +1,77 @@
+Here is the formatted transcript:
+
+**Speaker 1:** Hi, just take a look at it once. Let me know if my screen is visible. Yes, I can see.
+
+**Speaker 2:** Okay, so yeah, so we are thinking of using this following approach. So if you can see the step one, we are thinking of right again SQL proc, which will fetch the changes from the main table, which is the employee table here. Using the SQL change tracker logic, right, the SQL change tracker. And then we are thinking of going and so using an Azure function, that will invoke the proc and store the changes in a new change table that we are referring to as outbox storage in the chat that you mentioned.
+
+**Speaker 1:** So here, the first question is that are we going to use the Azure function or should we go use a .NET background process that will fetch the changes since with the last known version, till the latest version, change version. We want us to use as your function or go ahead with the .NET background process. Both will be time triggered.
+
+**Speaker 2:** Yes, I will suggest to use the background process because as I mentioned before, there is a tool called the STAR project that we can use to create our application templates for running back APIs and background processes. There is not a template for Azure function. And as you know, with the background process, we will have full control, right? Right, right.
+
+**Speaker 1:** Okay, so in that case, we will go ahead with the background process that will invoke the SQL procedure after every certain period of time. We will have the last known system change version and from there, we'll fetch the latest version. We'll fetch all the changes made in the table using the change tracker.
+
+**Speaker 2:** Okay, next we'll again then go ahead and create a background process, another background process, not an Azure function. So the changes are now stored in a new change table. We are going to create a new table where we are going to drop the changes.
+
+**Speaker 1:** So what the new process background process will do, it will pull the change table and fetch the latest changes since the last run. Then convert the data into the required event schema and then publish the event in the event hub. And we'll also add a new column in the change table where we're going to store the published status like whether the event publishing was success or a failure.
+
+**Speaker 2:** So are we here with the user approach fine till now? You are mostly correct, but your voice is breaking. Is it for me or is it for everyone?
+
+**Speaker 1:** I think my internet is having problems. I think you are mostly correct, but let me clarify some points.
+
+**Speaker 2:** You are right. In the way that we will require two background processes. The first one is to read the changes. And the second one is shared. I think we can hear clearly. So is it my internet?
+
+**Speaker 1:** Yeah, looks like. Okay, my wife is... Let's try again.
+
+**Speaker 2:** Maybe I'll stop sharing it will use less data than...
+
+**Speaker 1:** Okay, can you hear me well? I can hear you better not much. Okay, okay. Let's try not no problem.
+
+**Speaker 2:** So we are we will require two background processes. And the first one is a high-level process used to read the changes. The second background process is in charge of publishing the change into our Azure event hub.
+
+**Speaker 1:** At a high level, we are good. But in the first background process...
+
+**Speaker 2:** We are good to use the outbox pattern. Did you did you check or did you hear about the outbox pattern for event published?
+
+**Speaker 1:** I so we went through the sample that you had shared previously. I think that was from account management team. So they had used outbox pattern, right? So they were reading the changes from a new change table. And then they were publishing that event.
+
+**Speaker 2:** So I we had gone through that we took reference from that only. That was also using the I think that was also implementing the outbox pattern. Yeah.
+
+**Speaker 1:** Great. And in a new chill, we are using or the company suggests to use the old box pattern. And instead of as you know, team, we can do everything with just one background process. I mean, if you review the account management example, also you can check the other example, the client implementation as your functions, I think.
+
+**Speaker 2:** You will see that for example, in the case of client implementation, the other repository, they are using Cosmos instead of SQL server for the outbox table. And Cosmos I think have a built-in trigger for Azure functions.
+
+**Speaker 1:** Yes, yes, maybe I will share you first... Yeah, let's go through that. And then we can connect with you...
+
+**Speaker 2:** What about your local setup for your local tests? Yeah, so actually, another guy is working on that Docker setup in local. I think he faced some hurdle on the way. And he is working with our take-lit fixer issue.
+
+**Speaker 1:** So once he is able to set up the Docker desktop in his local, where he is going to set it up for in our systems as well. And then we are going to try out the emulator that will send us for the event hub, right?
+
+**Speaker 2:** So that we can test out the events in our local. So that will set it up in our local once that guy is complete.
+
+**Speaker 1:** Okay, other team, maybe you can start to check the start project tool. Right? As I mentioned, this tool can help us to create the background process. Mainly, it will help us with the Terraform and the GitHub action that there is a lot of files.
+
+**Speaker 2:** But talking about the net parties just about ground process. But the suggestion is to use that tool instead of right manually the entire project.
+
+**Speaker 1:** Okay, we'll use that tool. We'll explore that. And if we have some questions, we'll come up. Yeah. Yeah. Sure.
+
+**Speaker 2:** Regarding the new get package, you send us a link that you are talking about. We'll go through it. Maybe you can schedule another call where you show us to import that in our project and use that to convert the data into the event of object.
+
+**Speaker 1:** Yes, yes, maybe I will share you first... Yeah, let's go through that. And then we can connect with you...
+
+**Speaker 2:** What I will share you is my SQL procedure draft, which is under validation. And then I will share you the nugget repository. And then maybe we can schedule another meeting used to understand how it works with this library.
+
+**Speaker 1:** Okay, I think that will be the next steps. Yeah. This was great. Thank you for this. What will be the dot net version? Should we use the latest nine?
+
+**Speaker 2:** That's a good question. I think the teams are using the eight version. But if we use the start project, we will have the right version.
+
+**Speaker 1:** Okay, also, you can check the versions in our take up in the take step option. You will you can see all the versions.
+
+**Speaker 2:** Okay. Richard, what is your holiday plan during this new year?
+
+**Speaker 1:** I will be on PTO from starting from tomorrow. And I will return on Monday. Okay. And then I will leave again in there...
+
+**Speaker 2:** Yes. And then I will I will be on PTO again on I think the first first week of January. Okay.
+
+**Speaker 1:** Any other questions? Do you plan setting up the application? You are good?
+
+**Speaker 2:** Yeah. Okay, okay. Thank you, Richard, for your time. And we'll proceed accordingly. And we'll let you know how the things goes.

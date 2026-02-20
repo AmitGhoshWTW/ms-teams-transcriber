@@ -1,0 +1,45 @@
+Here is the structured Minutes of Meeting (MOM):
+
+**Meeting Title:** Technical Discussion on Event Processing Architecture
+
+**Date:** Not mentioned in the transcript
+
+**Participants:**
+
+* Speaker 1 (Richard)
+* Speaker 2
+* Other team members (mentioned in passing, but not explicitly named)
+
+**Agenda:**
+
+* Review of event processing architecture design
+* Discussion on using Azure functions vs .NET background processes
+* Overview of outbox pattern and its implementation
+* Review of local setup for testing and debugging
+
+**Key Decisions:**
+
+* Use a .NET background process to fetch changes from the main table and store them in a new change table (outbox)
+* Create two background processes: one for reading changes and another for publishing events to Azure Event Hub
+* Explore using the STAR project tool to create application templates for running background APIs and processes
+
+**Action Items:**
+
+* Richard will share his SQL procedure draft under validation
+* Speaker 2 will share the nugget repository
+* Team member working on Docker setup in local will resolve take-lit fixer issue
+* Team members can start checking out the STAR project tool and exploring its capabilities
+* Speaker 1 will explore using the latest .NET version (possibly 9) or check with teams for their preferred version
+
+**Risks / Concerns:**
+
+* Internet connectivity issues during the meeting
+* Possible hurdles in setting up local testing environment
+* Uncertainty around team member availability due to holiday plans
+
+**Next Steps:**
+
+* Schedule another call to review and discuss the outbox pattern implementation
+* Explore using the STAR project tool for creating background processes
+* Resolve take-lit fixer issue in local Docker setup
+* Review and test event processing architecture design

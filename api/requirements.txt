@@ -1,0 +1,15 @@
+# fastapi
+# uvicorn
+# openai-whisper
+# ffmpeg-python
+# requests
+# python-multipart
+# torch
+
+fastapi
+uvicorn
+faster-whisper
+ffmpeg-python
+requests
+python-multipart
+torch
