@@ -263,15 +263,3 @@ form-data:
 - Suitable for enterprise / confidential meetings  
 
 ---
-
-# 🚧 Future Enhancements
-
-- OneDrive auto-detection (MS Graph)
-- Windows Service auto-processing
-- GUI Desktop App (WPF/PySide)
-- Speaker diarization (pyannote)
-- PDF / DOCX export
-- Vector search on past meetings
-- Chat-with-meeting-agent
-
----
